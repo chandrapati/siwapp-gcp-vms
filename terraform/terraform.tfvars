@@ -1,7 +1,7 @@
 # GCP Siwapp Deployment Configuration
 
 # REQUIRED: Your GCP Project ID
-gcp_project_id = "gcp-cswsujitgcp-nprd-23971"
+gcp_project_id = "<Project-ID>"
 
 # General Settings
 gcp_region = "us-central1"
